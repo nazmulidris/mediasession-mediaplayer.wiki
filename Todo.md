@@ -5,4 +5,4 @@ Open items:
   place than the Activity code.
 
 Future enhancements:
-- TBD.
+- ExoPlayer integration.
