@@ -1,1 +1,1 @@
-Welcome to the mediasession-mediaplayer wiki!
+The goal of this project is to create a clean abstraction about MediaSession and MediaPlayer to make it easier to build apps that use this. Stretch goals are to create abstractions for ExoPlayer that leverage [its integration with MediaSession](https://github.com/google/ExoPlayer/tree/r2.5.0/extensions/mediasession/src/main/java/com/google/android/exoplayer2/ext/mediasession).
