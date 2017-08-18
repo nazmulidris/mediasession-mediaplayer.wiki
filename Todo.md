@@ -1,4 +1,4 @@
-# Open items:
+# Open issues:
 - When playback is paused, and the notification is swiped away, it doesn't fire the stop action. 
 - Clean up the notifications code so that it doesn't do anything needless.
 - Create Audio focus support for MediaPlayer holder.
