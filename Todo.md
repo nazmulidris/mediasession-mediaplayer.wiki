@@ -1,6 +1,6 @@
 # Open issues:
 
-- *Robust client code* - Extract client code out of MainActivity to consolidate usage of MediaBrowser and MediaSession in separate classes/interfaces.
+- *Robust client code* - Extract client code out of MainActivity to consolidate usage of MediaBrowser and MediaSession in separate classes/interfaces (in client package).
 - *Seekbar integration* - React to metadata change and playbackstate change in order to update seekbar. Allow user to move seekbar to update playback progress via TransportControl.
 - *Reduce PlaybackInfoListener* - The MusicPlayerHolder no longer needs to have an Executor to report the progress of the music (position, duration). This is going to be handled on the client-side by using MediaSession (PlaybackState and Metadata).
 - *Audio Focus* - Create Audio focus support for MediaPlayer holder.
