@@ -1,10 +1,11 @@
 # Open issues:
 
-1. *Robust client code* - Clean up the client code in MainActivity to consolidate usage of MediaBrowser API in 
+- *Robust client code* - Clean up the client code in MainActivity to consolidate usage of MediaBrowser API in 
   a separate place than the Activity code.
-2. *Reduce PlaybackInfoListener* - The MusicPlayerHolder no longer needs to have an Executor to report the progress of the music (position, duration). This is going to be handled on the client-side by using MediaSession (PlaybackState and Metadata).
-3. *Audio Focus* - Create Audio focus support for MediaPlayer holder.
-4. *Good UI* - Create a good UI for the app (currently it has no UI).
+- *Seekbar integration* - React to metadata change and playbackstate change in order to update seekbar. Allow user to move seekbar to update playback progress via TransportControl.
+- *Reduce PlaybackInfoListener* - The MusicPlayerHolder no longer needs to have an Executor to report the progress of the music (position, duration). This is going to be handled on the client-side by using MediaSession (PlaybackState and Metadata).
+- *Audio Focus* - Create Audio focus support for MediaPlayer holder.
+- *Good UI* - Create a good UI for the app (currently it has no UI).
 
 # Resolved:
 - *Unexpected service death* - When playback is paused, and the notification is swiped away, it doesn't fire the stop action. Subsequently, when the service is destroyed by Android (when the MainActivity is moved away from the foreground and 1 minute passes), it triggers onDestroy on the service. This in turn causes the MediaControllerCallback.onSessionDestroyed() to be called. I hook into this and clean up the Activity's state as if it was first launched (clear out the state data from the previously dead MusicService). [Look at the code for details](https://github.com/nazmulidris/mediasession-mediaplayer/commit/202b513c380aa449d433d98ff8fd24790cfe5a0a).
