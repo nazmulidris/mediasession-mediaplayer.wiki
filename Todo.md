@@ -11,6 +11,7 @@
 - **Notification swipe on pause does nothing** - When playback is paused, and the notification is swiped away, it doesn't fire the stop action. [Look at the commit comment for details](https://github.com/nazmulidris/mediasession-mediaplayer/commit/48dfe216f62a44f09554fe713aae53f7b80ab36b#commitcomment-23725144). Note that this is just a hack (not the real fix, which is below).
 - **Notification swipe on pause does not fire MediaButton ACTION_STOP** - The bug was in the MusicPlayerHolder which was not correctly generating the playback state for the MediaSession. It didn't tell the MediaSession to handle the ACTION_STOP, which is why the MediaController's TransportControl's STOP would not be propagated to the MediaPlayerHolder via the MediaSession. This has been fixed [here](https://github.com/nazmulidris/mediasession-mediaplayer/commit/afb70d05ff03e6b3fa1fb0d2f8a3a3645a6fc35c#commitcomment-23735990).
 - **Clean notifications** - Clean up the notifications code so that it doesn't do anything needless.
+- **Organize packages** - Separate the code into packages for ui, client, service, player, etc.
 
 
 # Future enhancements:
