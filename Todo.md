@@ -1,18 +1,48 @@
 # Open issues:
 
-- **Robust client code** - Extract client code out of MainActivity to consolidate usage of MediaBrowser and MediaSession in separate classes/interfaces (in client package).
-- **Seekbar integration** - React to metadata change and playbackstate change in order to update seekbar. Allow user to move seekbar to update playback progress via TransportControl.
-- **Reduce PlaybackInfoListener** - The MusicPlayerHolder no longer needs to have an Executor to report the progress of the music (position, duration). This is going to be handled on the client-side by using MediaSession (PlaybackState and Metadata).
-- **Audio Focus** - Create Audio focus support for MediaPlayer holder.
-- **Good UI** - Create a good UI for the app (currently it has no UI).
+**Robust client code** 
+
+- Extract client code out of MainActivity to consolidate usage of MediaBrowser and MediaSession in separate classes/interfaces (in client package).
+
+**Seekbar integration**
+
+- React to metadata change and playbackstate change in order to update seekbar. 
+- Allow user to move seekbar to update playback progress via TransportControl.
+
+**Reduce PlaybackInfoListener**
+
+- The MusicPlayerHolder no longer needs to have an Executor to report the progress of the music (position, duration). This is going to be handled on the client-side by using MediaSession (PlaybackState and Metadata).
+
+**Audio Focus**
+
+- Create Audio focus support for MediaPlayer holder.
+
+**Good UI**
+
+- Create a good UI for the app (currently it has no UI).
 
 # Resolved:
-- **Unexpected service death** - When playback is paused, and the notification is swiped away, it doesn't fire the stop action. Subsequently, when the service is destroyed by Android (when the MainActivity is moved away from the foreground and 1 minute passes), it triggers onDestroy on the service. This in turn causes the MediaControllerCallback.onSessionDestroyed() to be called. I hook into this and clean up the Activity's state as if it was first launched (clear out the state data from the previously dead MusicService). [Look at the code for details](https://github.com/nazmulidris/mediasession-mediaplayer/commit/202b513c380aa449d433d98ff8fd24790cfe5a0a).
-- **Notification swipe on pause does nothing** - When playback is paused, and the notification is swiped away, it doesn't fire the stop action. [Look at the commit comment for details](https://github.com/nazmulidris/mediasession-mediaplayer/commit/48dfe216f62a44f09554fe713aae53f7b80ab36b#commitcomment-23725144). Note that this is just a hack (not the real fix, which is below).
-- **Notification swipe on pause does not fire MediaButton ACTION_STOP** - The bug was in the MusicPlayerHolder which was not correctly generating the playback state for the MediaSession. It didn't tell the MediaSession to handle the ACTION_STOP, which is why the MediaController's TransportControl's STOP would not be propagated to the MediaPlayerHolder via the MediaSession. This has been fixed [here](https://github.com/nazmulidris/mediasession-mediaplayer/commit/afb70d05ff03e6b3fa1fb0d2f8a3a3645a6fc35c#commitcomment-23735990).
-- **Clean notifications** - Clean up the notifications code so that it doesn't do anything needless.
-- **Organize packages** - Separate the code into packages for ui, client, service, player, etc.
 
+**Unexpected service death**
+
+- When playback is paused, and the notification is swiped away, it doesn't fire the stop action. Subsequently, when the service is destroyed by Android (when the MainActivity is moved away from the foreground and 1 minute passes), it triggers onDestroy on the service. This in turn causes the MediaControllerCallback.onSessionDestroyed() to be called. I hook into this and clean up the Activity's state as if it was first launched (clear out the state data from the previously dead MusicService). [Look at the code for details](https://github.com/nazmulidris/mediasession-mediaplayer/commit/202b513c380aa449d433d98ff8fd24790cfe5a0a).
+
+**Notification swipe on pause does nothing**
+
+- When playback is paused, and the notification is swiped away, it doesn't fire the stop action. [Look at the commit comment for details](https://github.com/nazmulidris/mediasession-mediaplayer/commit/48dfe216f62a44f09554fe713aae53f7b80ab36b#commitcomment-23725144). Note that this is just a hack (not the real fix, which is below).
+
+**Notification swipe on pause does not fire MediaButton ACTION_STOP**
+
+- The bug was in the MusicPlayerHolder which was not correctly generating the playback state for the MediaSession. It didn't tell the MediaSession to handle the ACTION_STOP, which is why the MediaController's TransportControl's STOP would not be propagated to the MediaPlayerHolder via the MediaSession. This has been fixed [here](https://github.com/nazmulidris/mediasession-mediaplayer/commit/afb70d05ff03e6b3fa1fb0d2f8a3a3645a6fc35c#commitcomment-23735990).
+
+**Clean notifications**
+
+- Clean up the notifications code so that it doesn't do anything needless.
+
+**Organize packages**
+
+- Separate the code into packages for ui, client, service, player, etc.
 
 # Future enhancements:
+
 - ExoPlayer integration.
