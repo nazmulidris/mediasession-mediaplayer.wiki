@@ -1,9 +1,5 @@
 # Open issues:
 
-**Robust client code** 
-
-- Extract client code out of MainActivity to consolidate usage of MediaBrowser and MediaSession in separate classes/interfaces (in client package).
-
 **Seekbar integration**
 
 - React to metadata change and playbackstate change in order to update seekbar. 
@@ -22,6 +18,11 @@
 - Create a good UI for the app (currently it has no UI).
 
 # Resolved:
+
+**Robust client code** 
+
+- Extract client code out of MainActivity to consolidate usage of MediaBrowser and MediaSession in separate classes/interfaces (in client package).
+- Resource cleanup is much more streamlined right now.
 
 **Unexpected service death**
 
