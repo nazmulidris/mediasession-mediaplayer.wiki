@@ -18,6 +18,7 @@
 
 **Robust client code** 
 
+- By managing our own state machine (on the client) we are able to filter out MediaSession events, eg: when the app goes from Play -> Pause, then to Play, the MediaSession fires a onMediaMetadataChanged() with the same metadata (which is already loaded). In this scenario, it's possible to ignore this. [More details on the commit and comments](https://github.com/nazmulidris/mediasession-mediaplayer/commit/6389b1336e9d0e6bac90515363d8218003f91514#commitcomment-23759181).
 - Extract client code out of MainActivity to consolidate usage of MediaBrowser and MediaSession in separate classes/interfaces (in client package).
 - Resource cleanup is much more streamlined right now.
 
