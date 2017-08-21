@@ -4,6 +4,10 @@
 
 - Create Audio focus support for MediaPlayer holder.
 
+**Sync w/ MediaSession in Activity death**
+
+- When the Activity is destroyed, the MediaSession still runs along with the MusicService, however, the UI goes out of sync when the Activity is recreated. One solution is to adopt the YouTube / Apple Music approach of killing the service when the Activity is destroyed. Another is to figure out how to leverage MediaSession to restore UI state (playing/paused, metadata loaded, and seekbar sync). 
+
 **Good UI**
 
 - Create a good UI for the app (currently it has no UI).
