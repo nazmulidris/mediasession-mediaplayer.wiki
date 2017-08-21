@@ -1,14 +1,5 @@
 # Open issues:
 
-**Seekbar integration**
-
-- React to metadata change and playbackstate change in order to update seekbar. 
-- Allow user to move seekbar to update playback progress via TransportControl.
-
-**Reduce PlaybackInfoListener**
-
-- The MusicPlayerHolder no longer needs to have an Executor to report the progress of the music (position, duration). This is going to be handled on the client-side by using MediaSession (PlaybackState and Metadata).
-
 **Audio Focus**
 
 - Create Audio focus support for MediaPlayer holder.
@@ -18,6 +9,12 @@
 - Create a good UI for the app (currently it has no UI).
 
 # Resolved:
+
+**Seekbar integration**
+
+- React to metadata change and playbackstate change in order to update seekbar. 
+- Allow user to move seekbar to update playback progress via TransportControl.
+- [Look at commit and comments to see this integration](https://github.com/nazmulidris/mediasession-mediaplayer/commit/363ef8f4c68cacb6dfac9feba639a9729f9fd21e#commitcomment-23759845).
 
 **Robust client code** 
 
