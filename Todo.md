@@ -6,7 +6,7 @@
 
 **Sync w/ MediaSession in Activity death**
 
-- When the Activity is destroyed, the MediaSession still runs along with the MusicService, however, the UI goes out of sync when the Activity is recreated. One solution is to adopt the YouTube / Apple Music approach of killing the service when the Activity is destroyed. Another is to figure out how to leverage MediaSession to restore UI state (playing/paused, metadata loaded, and seekbar sync). 
+- When the Activity is destroyed, the MediaSession still runs along with the MusicService, however, the UI goes out of sync when the Activity is recreated. Figure out how to leverage MediaSession to restore UI state (playing/paused, metadata loaded, and seekbar sync). Here are the [relevant docs on developers.android.com](https://developer.android.com/guide/topics/media-apps/audio-app/building-a-mediabrowser-client.html). 
 
 **Good UI**
 
