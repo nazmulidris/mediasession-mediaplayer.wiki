@@ -1,12 +1,16 @@
 # Open issues:
 
-**Audio Focus**
-
-- Create Audio focus support for MediaPlayer holder.
-
 **Sync w/ MediaSession in Activity death**
 
 - When the Activity is destroyed, the MediaSession still runs along with the MusicService, however, the UI goes out of sync when the Activity is recreated. Figure out how to leverage MediaSession to restore UI state (playing/paused, metadata loaded, and seekbar sync). Here are the [relevant docs on developers.android.com](https://developer.android.com/guide/topics/media-apps/audio-app/building-a-mediabrowser-client.html). 
+
+**Audio Focus**
+
+- Create Audio focus support for MediaPlayer adapter.
+- Create Audio focus support for ExoPlayer adapter.
+
+**ExoPlayer & MediaPlayer support**
+- [More info on the ExoPlayer MediaSession connector](https://medium.com/google-exoplayer/the-mediasession-extension-for-exoplayer-82b9619deb2d). Leverage this design in building out the MediaPlayer support.
 
 **Good UI**
 
