@@ -52,4 +52,4 @@
 
 # Future enhancements:
 
-- ExoPlayer integration.
+- Video playback support.
