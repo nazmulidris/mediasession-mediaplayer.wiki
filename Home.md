@@ -3,3 +3,5 @@ The goals of this project are to:
 2. Create abstractions for ExoPlayer that leverage [its integration with MediaSession](https://github.com/google/ExoPlayer/tree/r2.5.0/extensions/mediasession/src/main/java/com/google/android/exoplayer2/ext/mediasession).
 
 ![](https://raw.githubusercontent.com/nazmulidris/mediasession-mediaplayer/master/docs/MediaSession%20-%20controls.png)
+
+Please refer to the [Todo page](wiki/Todo) to see all the current development tasks and a history of what has been done already.
