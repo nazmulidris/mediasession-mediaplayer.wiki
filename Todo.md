@@ -16,7 +16,7 @@
 
 **Sync w/ MediaSession in Activity death**
 
-- When the Activity is destroyed, the MediaSession still runs along with the MusicService, however, the UI goes out of sync when the Activity is recreated. Figure out how to leverage MediaSession to restore UI state (playing/paused, metadata loaded, and seekbar sync). Here are the [relevant docs on developers.android.com](https://developer.android.com/guide/topics/media-apps/audio-app/building-a-mediabrowser-client.html). [More info on the commit that implements this change](https://github.com/nazmulidris/mediasession-mediaplayer/commit/597679b3c42194dc3d1ca448373a3f37e5f88ac6#commitcomment-23882384).
+- When the Activity is destroyed, the MediaSession still runs along with the MusicService, however, the UI goes out of sync when the Activity is recreated. Leverage MediaSession to restore UI state (playing/paused, metadata loaded, and seekbar sync). Here are the [relevant docs on developers.android.com](https://developer.android.com/guide/topics/media-apps/audio-app/building-a-mediabrowser-client.html). [More info on the commit that implements this change](https://github.com/nazmulidris/mediasession-mediaplayer/commit/597679b3c42194dc3d1ca448373a3f37e5f88ac6#commitcomment-23882384).
 
 **Seekbar integration**
 
