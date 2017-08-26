@@ -1,3 +1,5 @@
 The goals of this project are to:
-1. Create a clean abstraction about MediaSession and MediaPlayer to make it easier to build apps that use this. 
+1. Create a clean abstraction around MediaSession and MediaPlayer to make it easier to build apps that use both, and need a way to work with Media Buttons, Assistant, Lock screen controls, MediaStyle Notifications, Android Auto, etc. 
 2. Create abstractions for ExoPlayer that leverage [its integration with MediaSession](https://github.com/google/ExoPlayer/tree/r2.5.0/extensions/mediasession/src/main/java/com/google/android/exoplayer2/ext/mediasession).
+
+![](https://raw.githubusercontent.com/nazmulidris/mediasession-mediaplayer/master/docs/MediaSession%20-%20controls.png)
