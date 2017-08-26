@@ -5,7 +5,7 @@
 - Create Audio focus support for MediaPlayer adapter.
 - Create Audio focus support for ExoPlayer adapter.
 
-**ExoPlayer & MediaPlayer support**
+**ExoPlayer support**
 - [More info on the ExoPlayer MediaSession connector](https://medium.com/google-exoplayer/the-mediasession-extension-for-exoplayer-82b9619deb2d). Leverage this design in building out the MediaPlayer support.
 
 **Good UI**
