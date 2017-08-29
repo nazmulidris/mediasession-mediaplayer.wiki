@@ -5,6 +5,10 @@
 - Replace MediaBrowserService and MediaBrowser with own service and AIDL / IPC layer.
 - Client starts with browsing content, or creating queues of content.
 
+**SeekBar**
+
+- Move seekbar handling into the client library and outside of the activity (pass a Seekbar into the client and it should automatically know how to handle user seeking, and updating seekbar progress with playback).
+
 **Audio Focus**
 
 - Create Audio focus support for MediaPlayer adapter.
