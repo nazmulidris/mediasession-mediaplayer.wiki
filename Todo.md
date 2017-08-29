@@ -1,5 +1,10 @@
 # Open issues:
 
+**Queue first approach**
+
+- Replace MediaBrowserService and MediaBrowser with own service and AIDL / IPC layer.
+- Client starts with browsing content, or creating queues of content.
+
 **Audio Focus**
 
 - Create Audio focus support for MediaPlayer adapter.
